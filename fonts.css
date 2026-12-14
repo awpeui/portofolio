@@ -1,0 +1,8 @@
+/* JetBrains Mono — self-hosted (variable font, weights 400-800, latin subset) */
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 400 800;
+  font-display: swap;
+  src: url('JBM-Variable.woff2') format('woff2');
+}
